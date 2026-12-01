@@ -4,7 +4,7 @@ return {
   "AstroNvim/astroui",
   ---@type AstroUIOpts
   opts = {
-    colorscheme = "kanagawa-dragon",
+    colorscheme = "zenbones",
     icons = {},
   },
 }
